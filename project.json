@@ -52,6 +52,13 @@
         "testCaseType": "TestCase",
         "executionTemplateInvokeIsolated": false,
         "fileName": "GitHub Demo\\TC_01Github Demo.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "7053e4f1-5969-4e20-a069-336626c58f78",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "GitHub Demo\\TC_02.xaml"
       }
     ],
     "saveToCloud": false
